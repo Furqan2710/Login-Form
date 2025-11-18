@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup Login System</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+  <div id="signupPage" class="page">
+    <h2>Create Account</h2>
+    <input type="text" id="su_name" placeholder="Enter Name" />
+    <input type="email" id="su_email" placeholder="Enter Email" />
+    <input type="password" id="su_pass" placeholder="Enter Password" />
+    <button onclick="signup()">Sign Up</button>
+
+    <p>Already have an account? <span class="link" onclick="showLogin()">Login</span></p>
+  </div>
+
+
+  <div id="loginPage" class="page hidden">
+    <h2>Login</h2>
+    <input type="email" id="lo_email" placeholder="Enter Email" />
+    <input type="password" id="lo_pass" placeholder="Enter Password" />
+    <button onclick="login()">Login</button>
+
+    <p>Don’t have an account? <span class="link" onclick="showSignup()">Sign Up</span></p>
+  </div>
+
+  
+  <div id="dashboard" class="page hidden">
+    <h2 id="welcomeText">Welcome!</h2>
+    <button class="logoutBtn" onclick="logout()">Logout</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
